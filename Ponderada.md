@@ -124,3 +124,10 @@ void displayCountdown(const char* lightName, int duration, LiquidCrystal_I2C* lc
   }
 }
 ``` 
+
+### Feedbacks: 
+
+| *Avaliador* | *Feedback* | *Nota* |
+|-----------|----------|------|
+| *Daniel Guilger* | Projeto completo, Lucas. Montagem correta e compreensível (4 pontos), temporização adequada (3 pontos), código bem estruturado com transições corretas (3 pontos). O painel LCD foi uma adição pertinente. | *10* |
+| *Átila Neto* | Lucas, o teu projeto engloba todos os critérios requisitados pela professora Crishna. A montagem está organizada e funcionando (4 pontos), temporização também está de acordo com os critérios (3 pontos), acredito que o código está bem estruturado e utiliza ponteiros (3 pontos). | *10* |
