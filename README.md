@@ -3,10 +3,26 @@
 ### 30/10/2025
 
 ### Descrição
-Nessa ponderada, criei um sistema no arduino que simula o funcionamento de um semáforo (sinaleira) com três cores: vermelho, amarelo e verde. O sistema controla o tempo de cada cor e permite a configuração dos intervalos de tempo para cada fase do semáforo. Além disso, implementei uma tela que mostra o estado atual do semáforo e o tempo restante para a próxima mudança de cor.
+&emsp; Nessa ponderada, criei um sistema no arduino que simula o funcionamento de um semáforo (sinaleira) com três cores: vermelho, amarelo e verde. O sistema controla o tempo de cada cor e permite a configuração dos intervalos de tempo para cada fase do semáforo. Além disso, implementei uma tela que mostra o estado atual do semáforo e o tempo restante para a próxima mudança de cor.
 
 ### Vídeo Demonstrativo
 [Link para o vídeo demonstrativo](https://drive.google.com/file/d/1r0wVGE-6zuyxbQFMEPn5Kl1CYYj3FO7h/view?usp=sharing)
+
+### Materias Utilizados:
+- Placa Arduino Uno
+- LEDs (Vermelho, Amarelo, Verde)
+- Resistores
+- Protoboard
+- jumpers (Macho - Macho e Macho - Fêmea)
+- Display LCD 16x2 com I2C
+
+### Passo a passo da montagem:
+1. Conecte os LEDs nas portas digitais do Arduino (pinos 7, 8 e 9), essas conexões são feitas diretamente nos leds
+2. Crie uma conexão do port GND do Arduino para a protoboard
+3. Adicione resistores de 220 ohms em série com cada LED para limitar a corrente
+4. Conecte a perna negativa dos LEDs a protoboard
+5. Conecte o display LCD ao Arduino utilizando o módulo I2C para facilitar a conexão.
+6. Carregue o código no Arduino.
 
 ### Código Fonte
 ```cpp
@@ -124,6 +140,7 @@ void displayCountdown(const char* lightName, int duration, LiquidCrystal_I2C* lc
   }
 }
 ``` 
+&emsp; Este código implementa um sistema de semáforo (sinaleira) que utiliza três LEDs para simular as luzes (vermelha, amarela, verde) e um display LCD I2C para exibir o estado atual e uma contagem regressiva. O conceito central de programação demonstrado é o uso de ponteiros para o gerenciamento eficiente de recursos de hardware. Em vez de copiar o objeto complexo lcd para cada função (o que seria ineficiente e impediria o controle do hardware real), o programa passa apenas o seu endereço de memória (usando &lcd) para as funções auxiliares, como displayCountdown. Essas funções recebem este endereço em um parâmetro do tipo ponteiro (ex: LiquidCrystal_I2C* lcdPtr) e usam o operador de seta (->) para acessar os métodos (como print() e clear()) do objeto lcd original.
 
 ### Feedbacks: 
 
